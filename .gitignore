@@ -31,3 +31,6 @@ spring.log
 .env
 *.env
 application-local.properties
+
+# Local MCP client config (may hold credentials)
+.mcp.json
